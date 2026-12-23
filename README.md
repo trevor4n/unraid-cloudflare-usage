@@ -1,7 +1,22 @@
 # Cloudflare Usage for Unraid
 
+See how close your Cloudflare free plan is to its daily caps, on the Unraid Dashboard, and
+get a notification before a cap stops your Workers.
+
+![The Dashboard tile on a normal day and near the caps](docs/tile.png)
+
+*The tile on a normal day and near the caps, rendered by the test suite from sample data.*
+
+- **Tracks** Workers, Durable Objects, D1, KV and Workers AI usage against the Workers Free daily caps.
+- **Alerts** through Unraid notifications at 75% and 90% of a cap, before the API token expires, and when Worker errors are high.
+- **Installs** from one URL. It needs only bash, curl, jq and PHP, which all ship with Unraid.
+
+[Install](#install) · [How it works](#how-it-works) · [Alerts](#alerts) · [What it doesn't cover](#what-it-doesnt-cover)
+
 Plugin name: `cloudflare.usage`. An independent project, not affiliated with or endorsed by
 Cloudflare, Inc.
+
+## What it watches
 
 An Unraid 7 plugin. It adds a **Cloudflare** tile to the Dashboard showing today's
 usage against the Workers Free plan daily caps, and raises Unraid notifications:
